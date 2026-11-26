@@ -1,0 +1,37 @@
+{
+  "name": "cabofrio-digital",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev:cidadao",
+    "dev:legacy": "vite",
+    "build:cidadao": "npm --prefix cabo-frio-cidadao run build",
+    "build:prefeitura": "npm --prefix cabo-frio-prefeitura run build",
+    "dev:cidadao": "npm --prefix cabo-frio-cidadao run dev",
+    "dev:prefeitura": "npm --prefix cabo-frio-prefeitura run dev",
+    "server": "npm --prefix server run dev"
+  },
+  "dependencies": {
+    "@google/genai": "^2.32.0",
+    "@react-oauth/google": "^0.13.5",
+    "@tailwindcss/postcss": "^4.3.3",
+    "axios": "^1.21.0",
+    "dotenv": "^18.0.9",
+    "lucide-react": "^1.63.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "autoprefixer": "^10.6.2",
+    "oxlint": "^1.89.0",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^4.3.3",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.5"
+  }
+}

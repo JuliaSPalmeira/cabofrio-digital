@@ -1,0 +1,39 @@
+.top-nav-button {
+  display: flex;
+  min-height: 34px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 11px;
+  border: 1px solid #d5e5ec;
+  border-radius: 8px;
+  background: #f4fafb;
+  color: #14708a;
+  font-size: 0.625rem;
+  font-weight: 800;
+}
+
+.top-nav-button:hover {
+  background: #e5f4f6;
+}
+
+.desktop-warning {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .desktop-warning {
+    display: block;
+    margin: 20px 15px;
+    padding: 16px;
+    border: 1px solid #e8d8a8;
+    border-radius: 10px;
+    background: #fff9e8;
+    color: #755e27;
+    font-size: 0.75rem;
+    line-height: 1.6;
+  }
+
+  .admin-content {
+    display: none;
+  }
+}
