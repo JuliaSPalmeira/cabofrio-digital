@@ -2,6 +2,11 @@
 
 O workspace reúne dois frontends independentes e um servidor Express que centraliza a base simulada de chamados.
 
+### 🌐 Links de Acesso
+* 🔗 [Acessar App do Cidadão](http://localhost:5173)
+* 🔗 [Acessar Painel da Prefeitura](http://localhost:5174)
+
+
 ## Aplicações
 
 - `cabo-frio-cidadao`: aplicativo independente para cidadãos abrirem e acompanharem chamados.
